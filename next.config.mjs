@@ -7,12 +7,14 @@ const nextConfig = {
     unoptimized: true,
   },
   async rewrites() {
-    return [
-      {
-        source: '/',
-        destination: '/grina-holding.html',
-      },
-    ]
+    return {
+      beforeFiles: [
+        {
+          source: '/',
+          destination: '/grina-holding.html',
+        },
+      ],
+    }
   },
 }
 
